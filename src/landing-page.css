@@ -541,6 +541,12 @@ a {
   max-width: var(--max-width);
   width: 100%;
 }
+@media (max-width: 640px) {
+  .why-z-maths__row {
+    display: flex;
+    flex-direction: column;
+  }
+}
 
 .why-card {
   background: white;

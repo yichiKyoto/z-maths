@@ -13,7 +13,7 @@ export default function NavBar() {
           <Link to="/">About</Link>
           <Link to="/book-a-lesson">Contact</Link>
           <a
-            href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID"
+            href="https://g.page/r/CQh4Urd766NmEAI/review"
             target="_blank"
             rel="noopener noreferrer">
               Write a Google Review

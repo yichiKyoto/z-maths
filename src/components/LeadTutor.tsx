@@ -35,7 +35,7 @@ export default function LeadTutor() {
 
 <div className="lead-tutor__subjects">
         <div className="lead-tutor__subjects-header">
-          <h4>Subjects offered</h4>
+          <h4>All subjects $50/hr</h4>
         </div>
         <div className="lead-tutor__subject-pills">
           {SUBJECTS.map((subject) => (
@@ -44,7 +44,7 @@ export default function LeadTutor() {
             </span>
           ))}
         </div>
-        {/* <p className="lead-tutor__duration">*A travel fee of up to $10 may apply for lessons at your home.</p> */}
+        <p className="lead-tutor__duration">*A travel fee of up to $10 may apply for lessons at your home.</p>
       </div>
     </section>
   );

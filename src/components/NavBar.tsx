@@ -1,4 +1,5 @@
 import logo from "../assets/logo.png";
+import { Link } from "react-router-dom";
 
 export default function NavBar() {
   return (
@@ -9,9 +10,14 @@ export default function NavBar() {
           <h3>Z-Maths - Motivational 1 on 1 Tuition</h3>
         </div>
         <nav className="navbar__links">
-          <a href="#lead-tutor">About</a>
-          <a href="#contact">Book a Lesson</a>
-          <a href="#reviews">Write a Review</a>
+          <Link to="/">About</Link>
+          <Link to="/book-a-lesson">Contact</Link>
+          <a
+            href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID"
+            target="_blank"
+            rel="noopener noreferrer">
+              Write a Google Review
+          </a>
         </nav>
       </div>
     </header>

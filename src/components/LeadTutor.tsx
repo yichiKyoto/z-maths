@@ -1,4 +1,4 @@
-import ethanPhoto from "../assets/ethan-photo.png";
+import ethanPhoto from "../assets/logo.png";
 import MarkTick from "./MarkTick";
 
 const SUBJECTS = [
@@ -24,22 +24,18 @@ export default function LeadTutor() {
         <ul className="lead-tutor__stats">
           <li>
             <MarkTick size={20} />
-            <span>Maths Extension 1 — E4</span>
+            <span>Maths Extension 1 — Band E4</span>
           </li>
           <li>
             <MarkTick size={20} />
-            <span>Maths Extension 2 — E4</span>
-          </li>
-          <li>
-            <MarkTick size={20} />
-            <span>Teaching Ext 1 &amp; Ext 2 — 1 yr+</span>
+            <span>Maths Extension 2 — Band E4</span>
           </li>
         </ul>
       </div>
 
 <div className="lead-tutor__subjects">
         <div className="lead-tutor__subjects-header">
-          <h4>All subjects $50/hr</h4>
+          <h4>Subjects offered</h4>
         </div>
         <div className="lead-tutor__subject-pills">
           {SUBJECTS.map((subject) => (
@@ -48,7 +44,7 @@ export default function LeadTutor() {
             </span>
           ))}
         </div>
-        <p className="lead-tutor__duration">*typical duration 1.5 hours</p>
+        {/* <p className="lead-tutor__duration">*A travel fee of up to $10 may apply for lessons at your home.</p> */}
       </div>
     </section>
   );

@@ -34,15 +34,6 @@ export default function Reviews() {
           </article>
         ))}
       </div>
-
-      <a
-        className="reviews__cta"
-        href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Write a Google review →
-      </a>
     </section>
   );
 }

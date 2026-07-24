@@ -32,12 +32,9 @@ export default function WhyZMaths() {
           </p>
         </article>
         <article className="why-card">
-          <h3>Affordable Pricing</h3>
+          <h3>The reviews and results speak for themselves</h3>
           <p>
-            Most maths tutors charge $100 an hour or more. We believe 80% of
-            a student's result comes from the student, not the tutor — the
-            tutor's job is to guide you on how to study hard and smart, but
-            the actual studying is done by you.
+            Let Ethan's former students give their take on his tutoring below.
           </p>
         </article>
       </div>

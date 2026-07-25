@@ -35,7 +35,7 @@ export default function LeadTutor() {
 
 <div className="lead-tutor__subjects">
         <div className="lead-tutor__subjects-header">
-          <h4>All subjects $50/hr</h4>
+          <h4>All subjects starting from $50/hr</h4>
         </div>
         <div className="lead-tutor__subject-pills">
           {SUBJECTS.map((subject) => (
